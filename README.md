@@ -13,7 +13,7 @@ An end-to-end data analytics project on 6,744 ride requests, built with Python a
 ![Excel](https://img.shields.io/badge/Excel-PivotTables-217346?logo=microsoftexcel&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-[Notebook](src/python/supply-and-demand-gap-in-transportation-network-analysis.ipynb) · [Excel analysis](src/excel/uber-dataset-analysis.pdf) · [Project report](doc/booklet.pdf)
+[Notebook](src/python/analysis.ipynb) · [Excel analysis](src/excel/uber-dataset-analysis.pdf) · [Project report](doc/booklet.pdf)
 
 </div>
 
@@ -96,7 +96,7 @@ These are proposed actions from the analysis. This repository does not claim tha
 ```text
 supply-and-demand-gap-in-transportation-network/
 ├── src/
-│   ├── python/     # Jupyter Notebook (supply-and-demand-gap-in-transportation-network-analysis.ipynb) + README
+│   ├── python/     # Jupyter Notebook (analysis.ipynb) + README
 │   └── excel/      # Excel analysis (PDF export) + README
 ├── doc/            # Internship project report (PDF) + README
 ├── res/            # Charts from the notebook + repo thumbnail
@@ -114,7 +114,7 @@ pip install -r requirements.txt
 ```
 
 1. Download the dataset from Kaggle and save it as `src/python/UberDataSet.xlsx` (the dataset is not included in this repository).
-2. Run `jupyter notebook src/python/supply-and-demand-gap-in-transportation-network-analysis.ipynb`, then run all cells.
+2. Run `jupyter notebook src/python/analysis.ipynb`, then run all cells.
 
 Expected totals to check your run: 6,744 requests, 2,830 completed, 1,264 cancelled, 2,650 no cars available, 3,914 not completed.
 

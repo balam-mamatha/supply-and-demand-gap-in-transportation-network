@@ -3,7 +3,7 @@
 **Supply and Demand Gap in Transportation Network** | Germany360 internship project
 **Tools:** Python, pandas, matplotlib, seaborn, Jupyter
 
-This folder holds the notebook [`supply-and-demand-gap-in-transportation-network-analysis.ipynb`](supply-and-demand-gap-in-transportation-network-analysis.ipynb), which cleans 6,744 ride requests, builds a time-of-day feature, and measures where demand is not met.
+This folder holds the notebook [`analysis.ipynb`](analysis.ipynb), which cleans 6,744 ride requests, builds a time-of-day feature, and measures where demand is not met.
 
 ## Result in One Line
 
@@ -110,7 +110,7 @@ Proposed actions (from the analysis and the project report): keep drivers availa
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook src/python/supply-and-demand-gap-in-transportation-network-analysis.ipynb   # run from the repository root
+jupyter notebook src/python/analysis.ipynb   # run from the repository root
 ```
 
 Place your local copy of `UberDataSet.xlsx` in this folder first.
