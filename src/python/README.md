@@ -88,7 +88,7 @@ Supply-Demand Gap = Total Requests - Completed Trips = 6,744 - 2,830 = 3,914
 | 1 | [Trip status counts](../../res/1-trip-status-distribution.png) | 2,830 completed, 2,650 no cars, 1,264 cancelled |
 | 2 | [Trips by pickup point](../../res/2-trip-distribution-by-pickup-point.png) | City has slightly more requests than the Airport |
 | 3 | [Trips by time of day](../../res/3-trip-distribution-by-time-of-day.png) | Evening and morning are the busiest periods |
-| 4 | [Requests by hour of the day](../../res/4-requests-by-hour.png) | Peaks in the morning (5 to 10 AM) and evening (6 to 10 PM) |
+| 4 | [Requests by hour of the day](../../res/4-trip-completion-over-time.png) | Peaks in the morning (5 to 10 AM) and evening (6 to 10 PM) |
 | 5 | [Trip status distribution](../../res/5-trip-status-distribution-pie.png) | 42% completed, 58% not completed |
 | 6 | [Trip status by pickup point](../../res/6-trip-status-by-pickup-point.png) | Completed vs. not completed for Airport and City |
 | 7 | [Requests by status, pickup point and period](../../res/7-requests-by-status-pickup-period.png) | The two hotspots stand out |

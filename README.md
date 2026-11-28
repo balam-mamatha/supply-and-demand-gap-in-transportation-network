@@ -56,7 +56,7 @@ This is a supply problem at specific places and times, not a general shortage, s
 
 1. **Airport pickups fail because of availability.** 53% of Airport requests (1,713 of 3,237) had no car available, mostly in the evening.
 2. **City pickups fail because of cancellations.** 30% of City requests (1,066 of 3,507) were cancelled, mostly in the morning.
-3. **Demand is peaky.** Requests concentrate in the morning (about 5 to 10 AM) and evening (about 6 to 10 PM) hours, peaking around 6 PM ([chart](res/4-requests-by-hour.png)).
+3. **Demand is peaky.** Requests concentrate in the morning (about 5 to 10 AM) and evening (about 6 to 10 PM) hours, peaking around 6 PM ([chart](res/4-trip-completion-over-time.png)).
 
 Likely explanations from the project report (hypotheses, not proven by this data): drivers log off early in the evening just as flights arrive, and morning trips to the Airport are long and may leave drivers returning empty, so they prefer shorter City trips.
 
